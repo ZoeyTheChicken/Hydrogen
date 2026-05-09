@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.parallax.hydrogen.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HydrogenMegaPerformanceMixin",
+    "HydrogenBlockEntityOptimizer",
+    "HydrogenCollisionOptimizer",
+    "HydrogenEntityRenderCull",
+    "HydrogenEntityTickOptimizer",
+    "HydrogenMemoryOptimizer",
+    "HydrogenMobCullMixin",
+    "HydrogenNetworkOptimizer",
+    "HydrogenParticleMixin",
+    "HydrogenSoundOptimizer",
+    "HydrogenTickEqualizer",
+    "HydrogenWorldTickOptimizer",
+    "HydrogenMobCuller",
+    "ParallaxSuperFPS",
+    "TNTOptimizerParticleMixin",
+    "TNTOptimizerTickMixin",
+    "HydrogenFrameStabilizer",
+    "MinecraftServerMixin",
+    "GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

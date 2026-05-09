@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "hydrogen",
+  "version": "${version}",
+  "name": "Hydrogen",
+  "description": "Hydrogen is a mod designed for improving FPS in Minecraft. The mod is designed for improving FPS as much as possible.",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.parallax.hydrogen.Hydrogen"
+    ],
+    "client": [
+      "me.parallax.hydrogen.client.HydrogenClient"
+    ]
+  },
+  "mixins": [
+    "hydrogen.mixins.json",
+    {
+      "config": "hydrogen.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
